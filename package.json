@@ -1,0 +1,22 @@
+{
+  "name": "window-label",
+  "displayName": "Window Title",
+  "description": "Set a custom title for the current VS Code window",
+  "version": "1.0.0",
+  "publisher": "local",
+  "engines": { "vscode": "^1.80.0" },
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "windowLabel.set",
+        "title": "Window Title: Set Title"
+      },
+      {
+        "command": "windowLabel.clear",
+        "title": "Window Title: Clear Title"
+      }
+    ]
+  }
+}
